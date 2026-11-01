@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=1920, user-scalable=no">
+  <title>TV Sang</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">TV Sang</div>
+    <nav id="tabs" class="tabs">
+      <button class="tab focusable active" data-view="favs">Favoritos</button>
+      <button class="tab focusable" data-view="all">Todas las apps</button>
+      <button class="tab focusable" data-view="web">Web</button>
+    </nav>
+    <div id="clock" class="clock"></div>
+  </header>
+
+  <main id="grid" class="grid" aria-live="polite"></main>
+
+  <footer class="hint">
+    <span>OK: abrir</span>
+    <span>Atrás: salir</span>
+    <span id="status"></span>
+  </footer>
+
+  <script src="js/apps.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
